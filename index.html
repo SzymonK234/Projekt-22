@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        div{
+            flex-direction: column;
+            align-items: center;
+            display: flex;
+        
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            
+            border: 2px solid black;
+            border-radius: 15px;
+            padding: 40px;
+            background-color ;
+            width: 300px;
+        }
+        input{margin-bottom: 20px;}
+        
+    </style>
+    
+</head>
+<body>
+    <div>
+        <form>
+            <label><input type="checkbox" checked> Akceptuję regulamin</label>
+
+            <label><input type="radio" name="gender" checked> Mężczyzna</label>
+            <label><input type="radio" name="gender"> Kobieta</label>
+
+
+            <label for="1">tu nie możesz nic wpisać</label>
+            <input id="1" type="text" value="Nie można edytować" disabled>
+
+            <label for="2">Maksymalnie 10 znaków</label>
+            <input id="2" type="number" max="10" placeholder="max = 10">
+
+            <label for="3">Maksymalnie 5 liter</label>
+            <input id="3" type="text" maxlength="5" placeholder="max 5 liter">
+
+            <label for="4">Minimalnie 18 znaków</label>
+            <input id="4" type="number" min="18" placeholder="min = 18">
+
+            <label for="5">Tu możesz wpisać tylko kod pocztowy</label>
+            <input id="5" type="text" pattern="\d{2}-\d{3}" placeholder="XX-XX" required>
+
+            <label for="6">Tu nic nie możesz zmienić</label>
+            <input id="6" type="text" value="Nie możesz zmienić" readonly>
+
+            <label for="7">Tu musisz wpisac email</label>
+            <input id="7" type="email" placeholder="Podaj e-mail-pole obowiązkowe" required>
+
+            <label for="8">Tu jest szerokość 30 znaków</label>
+            <input type="text" size="30" placeholder="Szerokość = 30 znaków">
+
+            <label for="9">tu zmienia się do 10 liczb</label>
+            <input type="number" min="0" max="100" step="10" placeholder="co 10">
+
+            <label for="10">To jest wartość domyślna</label>
+            <input id="10" type="text" value="wartość domyślna">
+
+            <input type="submit" value="Wyślij">
+        </form>
+    </div>
+</body>
+</html>
